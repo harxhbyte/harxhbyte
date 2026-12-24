@@ -50,6 +50,31 @@
     <circle class="tw" cx="710" cy="50" r="1.2" fill="#e2e8f0"/>
     <circle class="tw2" cx="785" cy="30" r="1.5" fill="#c084fc"/>
 
+    <!-- Animated shooting star -->
+    <line x1="0" y1="22" x2="70" y2="34" stroke="#c084fc" stroke-width="1.8" stroke-linecap="round" opacity="0">
+      <animate attributeName="x1" values="40;760" dur="6s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="120;840" dur="6s" repeatCount="indefinite"/>
+      <animate attributeName="y1" values="12;44" dur="6s" repeatCount="indefinite"/>
+      <animate attributeName="y2" values="22;54" dur="6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.9;0;0" keyTimes="0;0.08;0.22;1" dur="6s" repeatCount="indefinite"/>
+    </line>
+
+    <!-- Drifting glowing fireflies -->
+    <circle cx="150" cy="100" r="2.2" fill="#c084fc" opacity="0.8">
+      <animate attributeName="cy" values="112;78;112" dur="5.5s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="145;175;145" dur="5.5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.2;0.95;0.2" dur="2.8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="690" cy="96" r="2.4" fill="#38bdf8" opacity="0.8">
+      <animate attributeName="cy" values="108;74;108" dur="6.2s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="695;662;695" dur="6.2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.25;1;0.25" dur="3.1s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="290" cy="105" r="1.8" fill="#e879f9" opacity="0.7">
+      <animate attributeName="cy" values="115;82;115" dur="4.8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.2;0.9;0.2" dur="2.5s" repeatCount="indefinite"/>
+    </circle>
+
     <!-- Mountains -->
     <path d="M0 118 L110 74 L210 104 L320 68 L430 98 L545 64 L665 96 L765 72 L860 110 L860 140 L0 140 Z" fill="url(#fMtn1)"/>
     <path d="M0 132 L145 96 L275 124 L430 90 L585 122 L725 94 L860 128 L860 140 L0 140 Z" fill="url(#fMtn2)"/>

@@ -52,6 +52,15 @@
     <circle class="twk2" cx="240" cy="48" r="1.0" fill="#e2e8f0"/>
     <circle class="twk" cx="382" cy="82" r="1.2" fill="#c084fc"/>
 
+    <!-- Shooting star across moonlit sky -->
+    <line x1="160" y1="18" x2="215" y2="32" stroke="#e0f2fe" stroke-width="1.5" stroke-linecap="round" opacity="0">
+      <animate attributeName="x1" values="120;320" dur="5.6s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="170;370" dur="5.6s" repeatCount="indefinite"/>
+      <animate attributeName="y1" values="10;42" dur="5.6s" repeatCount="indefinite"/>
+      <animate attributeName="y2" values="20;52" dur="5.6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.85;0;0" keyTimes="0;0.1;0.24;1" dur="5.6s" repeatCount="indefinite"/>
+    </line>
+
     <!-- Mountain silhouettes -->
     <path d="M0 175 L65 130 L125 162 L210 112 L295 152 L355 124 L420 158 L420 205 L0 205 Z" fill="url(#mtn1)"/>
     <path d="M0 190 L95 148 L175 182 L260 138 L345 174 L420 146 L420 205 L0 205 Z" fill="url(#mtn2)"/>

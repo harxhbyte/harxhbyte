@@ -49,7 +49,25 @@
   </defs>
 
   <rect width="860" height="120" rx="12" fill="#0d1117"/>
-  <ellipse cx="430" cy="54" rx="260" ry="52" fill="url(#aura)"/>
+  <ellipse cx="430" cy="54" rx="260" ry="52" fill="url(#aura)">
+    <animate attributeName="rx" values="240;295;240" dur="5s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.7;1;0.7" dur="5s" repeatCount="indefinite"/>
+  </ellipse>
+
+  <!-- Animated shooting star -->
+  <line x1="-80" y1="18" x2="10" y2="18" stroke="#c084fc" stroke-width="1.8" stroke-linecap="round" opacity="0">
+    <animate attributeName="x1" values="-100;880" dur="4.8s" repeatCount="indefinite"/>
+    <animate attributeName="x2" values="-10;970" dur="4.8s" repeatCount="indefinite"/>
+    <animate attributeName="y1" values="10;52" dur="4.8s" repeatCount="indefinite"/>
+    <animate attributeName="y2" values="15;57" dur="4.8s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;0.9;0.9;0;0" keyTimes="0;0.08;0.2;0.32;1" dur="4.8s" repeatCount="indefinite"/>
+  </line>
+
+  <!-- Subtle glowing under-bar -->
+  <rect x="240" y="72" width="380" height="2" rx="1" fill="url(#nameGrad)" opacity="0.65">
+    <animate attributeName="width" values="180;420;180" dur="4.2s" repeatCount="indefinite"/>
+    <animate attributeName="x" values="340;220;340" dur="4.2s" repeatCount="indefinite"/>
+  </rect>
 
   <!-- Subtle stars -->
   <circle class="twk" cx="110" cy="30" r="1.8" fill="#c084fc" style="transform-origin:110px 30px"/>
