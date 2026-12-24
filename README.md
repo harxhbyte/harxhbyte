@@ -69,7 +69,7 @@ I'm **Harsh Gawde**, a B.Tech **Artificial Intelligence & Data Science** undergr
 <br />
 
 <!-- ==================== CONTRIBUTION PANEL (CENTERPIECE) ==================== -->
-### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/High%20Voltage.png" width="24" align="absmiddle" /> &nbsp;Contribution Panel
+### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/High%20Voltage.png" width="24" align="absmiddle" /> &nbsp;Contribution Panel
 
 <div align="center">
 
@@ -146,7 +146,7 @@ I'm **Harsh Gawde**, a B.Tech **Artificial Intelligence & Data Science** undergr
 <br />
 
 <!-- ==================== FEATURED PROJECTS ==================== -->
-### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Rocket.png" width="24" align="absmiddle" /> &nbsp;Featured Projects
+### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png" width="24" align="absmiddle" /> &nbsp;Featured Projects
 
 <div align="center">
   <table>
@@ -217,9 +217,9 @@ I'm **Harsh Gawde**, a B.Tech **Artificial Intelligence & Data Science** undergr
   <img src="https://streak-stats.demolab.com?user=harxhbyte&hide_border=true&background=131624&ring=a855f7&fire=c084fc&currStreakLabel=7dd3fc&sideLabels=cbd5e1&currStreakNum=f1f5f9&sideNums=f1f5f9&dates=64748b" alt="GitHub Streak" />
 </p>
 
-<!-- Activity Graph -->
+<!-- Profile Details & Contribution Graph (Tokyo Night / Midnight Purple) -->
 <p>
-  <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=harxhbyte&bg_color=131624&color=c084fc&line=a855f7&point=38bdf8&area=true&area_color=7c3aed&hide_border=true" alt="Activity Graph" />
+  <img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=harxhbyte&theme=tokyonight" alt="Harsh Gawde Contribution Details & Graph" />
 </p>
 
 </div>
