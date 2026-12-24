@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 205" width="420" height="205" fill="none">
+  <defs>
+    <linearGradient id="qBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.65"/>
+      <stop offset="50%" stop-color="#a855f7" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#c084fc" stop-opacity="0.5"/>
+    </linearGradient>
+    <linearGradient id="qBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#141328"/>
+      <stop offset="60%" stop-color="#0f1320"/>
+      <stop offset="100%" stop-color="#0d1117"/>
+    </linearGradient>
+    <linearGradient id="mtn1" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4c1d95" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0.9"/>
+    </linearGradient>
+    <linearGradient id="mtn2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#312e81" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0.95"/>
+    </linearGradient>
+    <radialGradient id="moonGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#e0e7ff" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .quote { font-family: 'Georgia', 'Times New Roman', serif; font-style: italic; }
+      .mono { font-family: 'JetBrains Mono', Consolas, monospace; }
+      .twk { animation: tw 3.4s ease-in-out infinite; }
+      .twk2 { animation: tw 4.2s ease-in-out 1.4s infinite; }
+      .pulse { animation: mp 4s ease-in-out infinite; }
+      @keyframes tw { 0%, 100% { opacity: 0.25; } 50% { opacity: 1; } }
+      @keyframes mp { 0%, 100% { opacity: 0.65; } 50% { opacity: 1; } }
+    </style>
+  </defs>
+
+  <clipPath id="cardClip">
+    <rect x="1" y="1" width="418" height="203" rx="14"/>
+  </clipPath>
+
+  <rect x="1" y="1" width="418" height="203" rx="14" fill="url(#qBg)" stroke="url(#qBorder)" stroke-width="1.5"/>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Moon & glow -->
+    <circle class="pulse" cx="352" cy="52" r="46" fill="url(#moonGlow)"/>
+    <circle cx="352" cy="52" r="15" fill="#e0e7ff" opacity="0.92"/>
+    <circle cx="359" cy="48" r="13" fill="#141328"/>
+
+    <!-- Stars -->
+    <circle class="twk" cx="275" cy="34" r="1.4" fill="#e2e8f0"/>
+    <circle class="twk2" cx="305" cy="60" r="1.1" fill="#c084fc"/>
+    <circle class="twk" cx="390" cy="30" r="1.3" fill="#7dd3fc"/>
+    <circle class="twk2" cx="240" cy="48" r="1.0" fill="#e2e8f0"/>
+    <circle class="twk" cx="382" cy="82" r="1.2" fill="#c084fc"/>
+
+    <!-- Mountain silhouettes -->
+    <path d="M0 175 L65 130 L125 162 L210 112 L295 152 L355 124 L420 158 L420 205 L0 205 Z" fill="url(#mtn1)"/>
+    <path d="M0 190 L95 148 L175 182 L260 138 L345 174 L420 146 L420 205 L0 205 Z" fill="url(#mtn2)"/>
+  </g>
+
+  <!-- Big quote glyph -->
+  <text x="26" y="54" font-size="50" fill="#a855f7" opacity="0.55" font-family="Georgia, serif">&#x201C;</text>
+
+  <!-- Quote text -->
+  <text x="42" y="88" class="quote" font-size="22" fill="#f1f5f9">Dream big.</text>
+  <text x="42" y="116" class="quote" font-size="22" fill="#c084fc">Code better.</text>
+  <text x="42" y="144" class="quote" font-size="22" fill="#7dd3fc">Keep growing.</text>
+
+  <!-- Attribution -->
+  <line x1="42" y1="164" x2="72" y2="164" stroke="#a855f7" stroke-width="2" stroke-linecap="round"/>
+  <text x="82" y="169" class="mono" font-size="13" fill="#cbd5e1" letter-spacing="0.8">Harsh</text>
+
+  <!-- Subtle corner label -->
+  <text x="396" y="188" text-anchor="end" class="mono" font-size="10" fill="#64748b">Better Tomorrow...</text>
+</svg>

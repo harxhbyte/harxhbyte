@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 120" width="860" height="120" fill="none">
+  <defs>
+    <linearGradient id="nameGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#c084fc">
+        <animate attributeName="stop-color" values="#c084fc;#38bdf8;#e879f9;#c084fc" dur="6s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="50%" stop-color="#818cf8">
+        <animate attributeName="stop-color" values="#818cf8;#a855f7;#38bdf8;#818cf8" dur="6s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#38bdf8">
+        <animate attributeName="stop-color" values="#38bdf8;#c084fc;#818cf8;#38bdf8" dur="6s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    <radialGradient id="aura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif; }
+      .cursor { animation: blink 1s steps(1) infinite; }
+      @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+      .sub1 { animation: cycle1 12s infinite; }
+      .sub2 { animation: cycle2 12s infinite; }
+      .sub3 { animation: cycle3 12s infinite; }
+      @keyframes cycle1 {
+        0%, 28% { opacity: 1; transform: translateY(0px); }
+        33%, 95% { opacity: 0; transform: translateY(-6px); }
+        100% { opacity: 1; transform: translateY(0px); }
+      }
+      @keyframes cycle2 {
+        0%, 30% { opacity: 0; transform: translateY(6px); }
+        35%, 61% { opacity: 1; transform: translateY(0px); }
+        66%, 100% { opacity: 0; transform: translateY(-6px); }
+      }
+      @keyframes cycle3 {
+        0%, 63% { opacity: 0; transform: translateY(6px); }
+        68%, 94% { opacity: 1; transform: translateY(0px); }
+        99%, 100% { opacity: 0; transform: translateY(-6px); }
+      }
+      .twk { animation: twinkle 3s ease-in-out infinite; }
+      .twk2 { animation: twinkle 4s ease-in-out 1.2s infinite; }
+      .twk3 { animation: twinkle 3.5s ease-in-out 0.6s infinite; }
+      @keyframes twinkle {
+        0%, 100% { opacity: 0.25; transform: scale(0.8); }
+        50% { opacity: 1; transform: scale(1.25); }
+      }
+    </style>
+  </defs>
+
+  <rect width="860" height="120" rx="12" fill="#0d1117"/>
+  <ellipse cx="430" cy="54" rx="260" ry="52" fill="url(#aura)"/>
+
+  <!-- Subtle stars -->
+  <circle class="twk" cx="110" cy="30" r="1.8" fill="#c084fc" style="transform-origin:110px 30px"/>
+  <circle class="twk2" cx="155" cy="84" r="1.4" fill="#38bdf8" style="transform-origin:155px 84px"/>
+  <circle class="twk3" cx="220" cy="24" r="1.3" fill="#e2e8f0" style="transform-origin:220px 24px"/>
+  <circle class="twk2" cx="745" cy="28" r="1.8" fill="#38bdf8" style="transform-origin:745px 28px"/>
+  <circle class="twk" cx="695" cy="88" r="1.5" fill="#c084fc" style="transform-origin:695px 88px"/>
+  <circle class="twk3" cx="635" cy="22" r="1.2" fill="#e2e8f0" style="transform-origin:635px 22px"/>
+
+  <!-- Main Title -->
+  <text x="430" y="62" text-anchor="middle" font-size="44" font-weight="800" letter-spacing="1.2">
+    <tspan class="mono" fill="#a855f7">&gt;_ </tspan>
+    <tspan class="sans" fill="url(#nameGrad)">Harsh Gawde</tspan>
+    <tspan class="mono cursor" fill="#38bdf8">_</tspan>
+  </text>
+
+  <!-- Rotating Subtitles -->
+  <text class="mono sub1" x="430" y="96" text-anchor="middle" font-size="15.5" fill="#94a3b8" letter-spacing="1">
+    B.Tech AI &amp; Data Science &#x2022; SDE &amp; Java Developer
+  </text>
+  <text class="mono sub2" x="430" y="96" text-anchor="middle" font-size="15.5" fill="#94a3b8" letter-spacing="1">
+    React.js &#x2022; Node.js &#x2022; Python &#x2022; SQL &#x2022; Machine Learning
+  </text>
+  <text class="mono sub3" x="430" y="96" text-anchor="middle" font-size="15.5" fill="#94a3b8" letter-spacing="1">
+    Code &#x2022; Build &#x2022; Innovate &#x2022; Indore, India
+  </text>
+</svg>

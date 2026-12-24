@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 140" width="860" height="140" fill="none">
+  <defs>
+    <linearGradient id="sky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="65%" stop-color="#171230"/>
+      <stop offset="100%" stop-color="#2e1065" stop-opacity="0.75"/>
+    </linearGradient>
+    <linearGradient id="fMtn1" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4c1d95" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#0d1117"/>
+    </linearGradient>
+    <linearGradient id="fMtn2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1e1b4b" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#0d1117"/>
+    </linearGradient>
+    <linearGradient id="txtG" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#c084fc"/>
+      <stop offset="50%" stop-color="#f1f5f9"/>
+      <stop offset="100%" stop-color="#7dd3fc"/>
+    </linearGradient>
+    <radialGradient id="fMoon" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#e0e7ff" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace; }
+      .tw { animation: t 3s ease-in-out infinite; }
+      .tw2 { animation: t 4.2s ease-in-out 1.1s infinite; }
+      @keyframes t { 0%, 100% { opacity: 0.25; } 50% { opacity: 1; } }
+    </style>
+  </defs>
+
+  <clipPath id="fc">
+    <rect width="860" height="140" rx="14"/>
+  </clipPath>
+
+  <g clip-path="url(#fc)">
+    <rect width="860" height="140" fill="url(#sky)"/>
+    <circle cx="430" cy="40" r="64" fill="url(#fMoon)"/>
+    <circle cx="430" cy="36" r="14" fill="#e0e7ff" opacity="0.88"/>
+    <circle cx="436" cy="32" r="12" fill="#101222"/>
+
+    <!-- Stars -->
+    <circle class="tw" cx="95" cy="32" r="1.5" fill="#e2e8f0"/>
+    <circle class="tw2" cx="180" cy="54" r="1.2" fill="#c084fc"/>
+    <circle class="tw" cx="275" cy="24" r="1.6" fill="#7dd3fc"/>
+    <circle class="tw2" cx="340" cy="48" r="1.2" fill="#e2e8f0"/>
+    <circle class="tw" cx="530" cy="44" r="1.3" fill="#c084fc"/>
+    <circle class="tw2" cx="615" cy="26" r="1.6" fill="#7dd3fc"/>
+    <circle class="tw" cx="710" cy="50" r="1.2" fill="#e2e8f0"/>
+    <circle class="tw2" cx="785" cy="30" r="1.5" fill="#c084fc"/>
+
+    <!-- Mountains -->
+    <path d="M0 118 L110 74 L210 104 L320 68 L430 98 L545 64 L665 96 L765 72 L860 110 L860 140 L0 140 Z" fill="url(#fMtn1)"/>
+    <path d="M0 132 L145 96 L275 124 L430 90 L585 122 L725 94 L860 128 L860 140 L0 140 Z" fill="url(#fMtn2)"/>
+
+    <text x="430" y="96" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="url(#txtG)" letter-spacing="0.8">
+      Thanks for visiting! &#x1F49C;
+    </text>
+    <text x="430" y="120" text-anchor="middle" class="mono" font-size="12" fill="#94a3b8" letter-spacing="1.2">
+      &#x201C; Keep Coding, Keep Growing &#x201D; &#x2022; Harsh Gawde
+    </text>
+  </g>
+</svg>
